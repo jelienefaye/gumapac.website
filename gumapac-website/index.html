@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sun-Art Bakery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header and Navigation -->
+    <header>
+        <div class="logo">Sun-Art Bakery</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#order">Order / Pre-order</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#about">About Us</a>
+            <a href="#delivery">Delivery &amp; Pickup</a>
+            <a href="#contact">Contact &amp; Location</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <h1>Fresh From Our Oven, Ordered in a Few Taps</h1>
+            <p class="tagline">Browse our menu and pre-order cakes, breads, and pastries online, with cashless payment options.</p>
+            <a href="#order" class="cta-button">Order Now</a>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about">
+            <h2>About Sun-Art Bakery</h2>
+            <img src="images/bakery.jpg" alt="Tray of freshly baked breads, pastries, and cakes from Sun-Art Bakery">
+            <p>Sun-Art Bakery is a neighborhood bakery that sells freshly baked breads, pastries, and cakes to local families, students, offices, and event organizers. We bake with care, using fresh ingredients and a handcrafted touch. Our website puts our menu, prices, and ordering in one place, so you no longer have to message us back and forth.</p>
+        </section>
+
+        <!-- Highlights Section -->
+        <section class="highlights">
+            <h2>What You Can Do on Our Website</h2>
+            <div class="cards">
+                <div class="card">
+                    <h3>Interactive Menu</h3>
+                    <p>See our breads, pastries, cakes, and specials with prices and photos.</p>
+                </div>
+                <div class="card">
+                    <h3>Online Pre-order</h3>
+                    <p>Choose your items, quantity, and pickup or delivery date for birthdays and events.</p>
+                </div>
+                <div class="card">
+                    <h3>Cashless Payment</h3>
+                    <p>Pay your deposit through GCash, Maya, or bank transfer.</p>
+                </div>
+                <div class="card">
+                    <h3>Location and Hours</h3>
+                    <p>Find our address, opening hours, and contact details in one place.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section class="content" id="menu">
+            <h2>Our Menu</h2>
+            <h3>Breads</h3>
+            <table>
+                <tr><th>Item</th><th>Notes</th><th>Price</th></tr>
+                <tr><td>Pandesal (10 pcs)</td><td>Baked fresh daily</td><td>₱20</td></tr>
+                <tr><td>Loaf Bread</td><td>Soft white loaf</td><td>₱50</td></tr>
+                <tr><td>Ensaymada</td><td>Butter and cheese</td><td>₱10</td></tr>
+            </table>
+            <h3>Pastries</h3>
+            <table>
+                <tr><th>Item</th><th>Notes</th><th>Price</th></tr>
+                <tr><td>Croissant</td><td>Buttery and flaky</td><td>₱25</td></tr>
+                <tr><td>Cookie</td><td>Assorted flavors</td><td>₱10</td></tr>
+                <tr><td>Torta</td><td>A taste of tradition in every bite</td><td>₱12</td></tr>
+                <tr><td>Crinkles</td><td>Soft, chewy, and dusted with joy</td><td>₱5</td></tr>
+                <tr><td>Cinnamon Roll</td><td>With cream cheese glaze</td><td>₱75</td></tr>
+                <tr><td>Cupcake</td><td>Assorted flavors</td><td>₱45</td></tr>
+            </table>
+            <h3>Cakes</h3>
+            <table>
+                <tr><th>Item</th><th>Notes</th><th>Price</th></tr>
+                <tr><td>Chocolate Cake (8 in)</td><td>Pre-order 2 days ahead</td><td>₱850</td></tr>
+                <tr><td>Ube Cake (8 in)</td><td>Pre-order 2 days ahead</td><td>₱900</td></tr>
+                <tr><td>Custom Cake</td><td>See the custom cake request below</td><td>Quote</td></tr>
+            </table>
+        </section>
+
+        <!-- Order Section -->
+        <section class="content alt" id="order">
+            <h2>Order / Pre-order</h2>
+            <h3>Pre-order Form</h3>
+            <form action="#" method="post">
+                <label>Name <input type="text" required></label>
+                <label>Phone <input type="tel" required></label>
+                <label>Items and quantity <textarea rows="3" placeholder="Example: 1 chocolate cake, 20 pandesal"></textarea></label>
+                <label>Pickup or delivery date <input type="date" required></label>
+                <label>Time <input type="time" required></label>
+                <label>Pickup or delivery
+                    <select>
+                        <option>Pickup</option>
+                        <option>Delivery</option>
+                    </select>
+                </label>
+                <label>Notes (cake message, allergies) <textarea rows="2"></textarea></label>
+                <button type="submit">Send Pre-order</button>
+            </form>
+
+            <h3>Custom Cake Request</h3>
+            <form action="#" method="post">
+                <label>Size <input type="text" placeholder="Example: 8 inch, 2 layers"></label>
+                <label>Flavor <input type="text"></label>
+                <label>Design inspiration <input type="file"></label>
+                <label>Event date <input type="date"></label>
+                <button type="submit">Request a Quote</button>
+            </form>
+
+            <h3>Payment Instructions</h3>
+            <p>We accept deposits through GCash, Maya, and bank transfer. After you send your pre-order, we will message you the payment details and confirm your order. You can also pay in cash on pickup.</p>
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="content" id="gallery">
+            <h2>Gallery</h2>
+            <div class="gallery">
+                <img src="images/bakery.jpg" alt="Tray of breads, pastries, and cakes">
+                <img src="images/cake.png">
+                <img src="images/cookies.png">
+                <img src="images/baking.png">
+            </div>
+        </section>
+
+        <!-- Delivery and Pickup Section -->
+        <section class="content alt" id="delivery">
+            <h2>Delivery &amp; Pickup</h2>
+            <p><strong>Pickup:</strong> Pick up your order at the bakery during opening hours. Cakes and bulk orders should be reserved ahead.</p>
+            <p><strong>Delivery:</strong> Delivery areas, fees, and lead times will be listed here, along with our courier and delivery partner options.</p>
+            <h3>Frequently Asked Questions</h3>
+            <p><strong>How early should I order a cake?</strong><br>We recommend at least 2 days before your event.</p>
+            <p><strong>What payments do you accept?</strong><br>GCash, Maya, bank transfer, and cash on pickup.</p>
+            <p><strong>Can I cancel my order?</strong><br>Please message us as early as possible.</p>
+        </section>
+
+        <!-- Contact and Location Section -->
+        <section class="content" id="contact">
+            <h2>Contact &amp; Location</h2>
+            <p>Address: add the bakery's full address here</p>
+            <p>Hours: add opening hours and holiday schedule here</p>
+            <p>Phone: 0900-000-0000 | Email: sunartbakery@email.com</p>
+            <img src="images/map.png">
+            <h3>Send Us a Message</h3>
+            <form action="#" method="post">
+                <label>Name <input type="text" required></label>
+                <label>Email <input type="email" required></label>
+                <label>Message <textarea rows="4" required></textarea></label>
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="highlights newsletter">
+            <h2>Get Promo and Seasonal Menu Updates</h2>
+            <form action="#" method="post">
+                <label>Email <input type="email" required></label>
+                <label>Phone <input type="tel"></label>
+                <label><input type="checkbox" required> I agree to receive updates from Sun-Art Bakery.</label>
+                <button type="submit">Sign Up</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>Contact: sunartbakery@email.com | 0900-000-0000</p>
+        <p>&copy; 2026 Sun-Art Bakery. Website developed by Jeliene Faye Gumapac.</p>
+    </footer>
+
+</body>
+</html>
